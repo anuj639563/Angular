@@ -1,1 +1,17 @@
 <p>my-component works!</p>
+
+<!-- interpolation data binding-->
+
+<h1>{{fullName}}</h1>
+
+<!--propery binding-->
+<img [src]="imageurl" alt="180">
+
+
+<!--event binding-->
+<button (click)="showMessage()">click me</button>
+
+<!--two -way -data binding-->
+<p>Enter your name :</p>
+<input type="text" [(ngModel)] = "name"/>
+<h1>{{name}}</h1>
